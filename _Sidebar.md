@@ -1,6 +1,9 @@
-**STL**
-* [[Vector]]
-* [[Map]]
+**C++**
+* [[Strings]]
+* [[Vectors]]
+* [[Maps]]
+* [[Pairs]]
+* [[Iterators]]
 * [[Set]]
 
 **Graphs**
